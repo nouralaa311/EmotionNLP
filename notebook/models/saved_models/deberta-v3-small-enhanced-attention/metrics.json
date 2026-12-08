@@ -1,0 +1,8 @@
+{
+  "test_accuracy": 0.9275,
+  "test_macro_f1": 0.8869110167374327,
+  "test_weighted_f1": 0.9295325699364019,
+  "best_val_macro_f1": 0.9143790593206624,
+  "max_len": 43,
+  "base_model": "microsoft/deberta-v3-small"
+}

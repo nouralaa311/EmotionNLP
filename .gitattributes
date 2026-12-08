@@ -1,0 +1,3 @@
+models/saved_models/best_deberta/*.safetensors filter=lfs diff=lfs merge=lfs -text
+models/saved_models/deberta-v3-small-enhanced-attention/*.bin filter=lfs diff=lfs merge=lfs -text
+notebook/models/saved_models/deberta-v3-small-enhanced-attention/*.bin filter=lfs diff=lfs merge=lfs -text
