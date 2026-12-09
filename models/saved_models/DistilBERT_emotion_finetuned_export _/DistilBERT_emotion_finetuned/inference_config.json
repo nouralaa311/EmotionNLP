@@ -1,0 +1,14 @@
+{
+  "base_model": "distilbert-base-uncased",
+  "max_length": 128,
+  "num_labels": 6,
+  "classes": [
+    "anger",
+    "fear",
+    "joy",
+    "love",
+    "sadness",
+    "surprise"
+  ],
+  "task": "emotion_classification"
+}

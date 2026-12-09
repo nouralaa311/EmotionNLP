@@ -1,0 +1,15 @@
+{
+  "Accuracy": 0.927,
+  "Balanced Accuracy": 0.9176968157467424,
+  "Precision (Macro)": 0.8717814644522006,
+  "Recall (Macro)": 0.9176968157467424,
+  "F1 (Macro)": 0.8912013031051166,
+  "Precision (Weighted)": 0.9331871375325954,
+  "Recall (Weighted)": 0.927,
+  "F1 (Weighted)": 0.9286017361149618,
+  "F1 (Micro)": 0.927,
+  "MCC": 0.904919792193342,
+  "Cohen Kappa": 0.9043329632242151,
+  "Log Loss": 0.2628274655488668,
+  "Top-2 Accuracy": 0.988
+}
